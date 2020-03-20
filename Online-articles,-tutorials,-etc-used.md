@@ -1,3 +1,5 @@
 [How To Install PostgreSQL 12 on Ubuntu 18.04 / Ubuntu 16.04](https://computingforgeeks.com/install-postgresql-12-on-ubuntu/)
 
 [Make column NOT NULL](https://stackoverflow.com/a/16197615/10617695)
+
+[Go Database/SQL](https://www.mindbowser.com/golang-go-database-sql/)
