@@ -4,4 +4,6 @@
 
 [Go Database/SQL](https://www.mindbowser.com/golang-go-database-sql/)
 
-[GO CORS](https://stackoverflow.com/a/29439630/10617695)
+[Go CORS](https://stackoverflow.com/a/29439630/10617695)
+
+[Go HS256](https://play.golang.org/p/NfFgzhtj-N)
