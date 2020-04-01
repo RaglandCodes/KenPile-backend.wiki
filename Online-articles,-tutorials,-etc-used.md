@@ -7,3 +7,5 @@
 [Go CORS](https://stackoverflow.com/a/29439630/10617695)
 
 [Go HS256](https://play.golang.org/p/NfFgzhtj-N)
+
+[Go decode base64](https://github.com/base64decode/examples/blob/master/base64decode.go)
