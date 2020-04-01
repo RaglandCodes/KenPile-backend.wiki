@@ -8,4 +8,4 @@
 
 [Go HS256](https://play.golang.org/p/NfFgzhtj-N)
 
-[Go decode base64](https://github.com/base64decode/examples/blob/master/base64decode.go)[.](https://golang.org/pkg/encoding/base64/)
+[Go decode base64](https://github.com/base64decode/examples/blob/master/base64decode.go) [.](https://golang.org/pkg/encoding/base64/)
