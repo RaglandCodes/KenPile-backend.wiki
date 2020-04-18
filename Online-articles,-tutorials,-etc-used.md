@@ -2,6 +2,8 @@
 
 [Make column NOT NULL](https://stackoverflow.com/a/16197615/10617695)
 
+[Go sql.NullString](https://medium.com/aubergine-solutions/how-i-handled-null-possible-values-from-database-rows-in-golang-521fb0ee267)
+
 [Add Column](https://www.postgresqltutorial.com/postgresql-add-column/)
 
 [Go Database/SQL](https://www.mindbowser.com/golang-go-database-sql/)
